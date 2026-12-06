@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZoomBuild</string>
+    <string name="service_desc">Menampilkan tombol zoom melayang yang melakukan gestur cubit (pinch) di layar. Tidak membaca isi layar.</string>
+</resources>
